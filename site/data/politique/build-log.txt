@@ -1,5 +1,5 @@
 Politique & monde : lecture de 20 sources (avec Gemini)…
-Sources lues : 20 ; muettes : 0 [] ; articles : 331
+Sources lues : 20 ; muettes : 0 [] ; articles : 333
   · Gemini gemini-flash-latest : HTTP 503 {
   "error": {
     "code": 503,
@@ -16,7 +16,7 @@ Sources lues : 20 ; muettes : 0 [] ; articles : 331
   }
 }
 
-Fiches détaillées : 5 pages lisibles sur 10 fiches.
-Fiches détaillées écrites : 5.
-Politique & monde n° 36 du 2026-12-01 : 10 sujets (6 France, 4 monde), mode Gemini (gemini-3.8-flash), fiches détaillées : 5.
-Demandes à l'IA (politique) : gemini-flash-latest 2, gemini-3.8-flash 1, gemini-flash-lite-latest 2
+Fiches détaillées : 10 pages lisibles sur 10 fiches.
+Fiches détaillées écrites : 9.
+Politique & monde n° 37 du 2026-12-02 : 10 sujets (6 France, 4 monde), mode Gemini (gemini-3.8-flash), fiches détaillées : 9.
+Demandes à l'IA (politique) : gemini-flash-latest 2, gemini-3.8-flash 1, gemini-flash-lite-latest 4
