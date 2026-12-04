@@ -1,5 +1,5 @@
 Politique & monde : lecture de 20 sources (avec Gemini)…
-Sources lues : 20 ; muettes : 0 [] ; articles : 324
+Sources lues : 19 ; muettes : 1 ['ONU Info'] ; articles : 328
   · Gemini gemini-flash-latest : HTTP 503 {
   "error": {
     "code": 503,
@@ -8,31 +8,7 @@ Sources lues : 20 ; muettes : 0 [] ; articles : 324
   }
 }
 
-  · Gemini gemini-flash-latest : HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  · Gemini gemini-3.8-flash : HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  · Gemini gemini-3.8-flash : HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-Fiches détaillées : 7 pages lisibles sur 10 fiches.
+Fiches détaillées : 8 pages lisibles sur 10 fiches.
 Fiches détaillées écrites : 7.
-Politique & monde n° 38 du 2026-12-03 : 10 sujets (6 France, 4 monde), mode Gemini (gemini-flash-lite-latest), fiches détaillées : 7.
-Demandes à l'IA (politique) : gemini-flash-latest 2, gemini-3.8-flash 2, gemini-flash-lite-latest 4
+Politique & monde n° 39 du 2026-12-04 : 10 sujets (6 France, 4 monde), mode Gemini (gemini-flash-latest), fiches détaillées : 7.
+Demandes à l'IA (politique) : gemini-flash-latest 2, gemini-flash-lite-latest 3
