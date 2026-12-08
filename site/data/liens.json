@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T14:28:26+00:00",
+ "at": "2026-12-08T15:24:02+00:00",
  "liens": [
   {
    "id": "argus",
@@ -63,7 +63,7 @@
    "nom": "Météo (Open-Meteo, modèles Météo-France)",
    "etat": "ok",
    "code": 200,
-   "ms": 72,
+   "ms": 147,
    "verifie": "2026-12-08",
    "echecs": 0
   },
@@ -72,7 +72,7 @@
    "nom": "Recherche d'adresses (Géoplateforme IGN)",
    "etat": "ok",
    "code": 200,
-   "ms": 1290,
+   "ms": 953,
    "verifie": "2026-12-08",
    "echecs": 0
   },
@@ -81,7 +81,7 @@
    "nom": "Itinéraire sans clé (OSRM)",
    "etat": "ok",
    "code": 200,
-   "ms": 804,
+   "ms": 796,
    "verifie": "2026-12-08",
    "echecs": 0
   },
@@ -90,7 +90,7 @@
    "nom": "Prix des carburants (données de l'État)",
    "etat": "ok",
    "code": 200,
-   "ms": 1128,
+   "ms": 1367,
    "verifie": "2026-12-08",
    "echecs": 0
   },
@@ -99,7 +99,7 @@
    "nom": "Bornes de recharge (base nationale ODRÉ)",
    "etat": "ok",
    "code": 200,
-   "ms": 723,
+   "ms": 1620,
    "verifie": "2026-12-08",
    "echecs": 0
   },
@@ -108,7 +108,7 @@
    "nom": "Voix à télécharger (Piper)",
    "etat": "ok",
    "code": 200,
-   "ms": 190,
+   "ms": 130,
    "verifie": "2026-12-08",
    "echecs": 0
   },
@@ -117,7 +117,7 @@
    "nom": "Exemples des voix",
    "etat": "ok",
    "code": 200,
-   "ms": 140,
+   "ms": 212,
    "verifie": "2026-12-08",
    "echecs": 0
   },
@@ -126,7 +126,7 @@
    "nom": "Trafic Bison Futé (relevé toutes les 20 minutes)",
    "etat": "ok",
    "code": 200,
-   "ms": 216,
+   "ms": 449,
    "verifie": "2026-12-08",
    "echecs": 0
   }
@@ -134,13 +134,13 @@
  "ia": {
   "sciences": {
    "date": "2026-12-08",
-   "ia": false,
-   "modele": null
+   "ia": true,
+   "modele": "gemini-3.5-flash-lite"
   },
   "politique": {
    "date": "2026-12-08",
-   "ia": false,
-   "modele": null
+   "ia": true,
+   "modele": "gemini-flash-lite-latest"
   }
  }
 }
