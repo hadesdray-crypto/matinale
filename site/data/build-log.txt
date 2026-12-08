@@ -2,7 +2,7 @@ Liens de « Comprendre » : 56 valides sur 56.
 Lecture de 42 sources (avec Gemini)…
   · ESA (technologie) : https://www.esa.int/rssfeed/Our_Activities/Space_Engineering_Technology ne répond pas (HTTPError)
 Sources lues : 41 ; muettes : 1 ['ESA (technologie)']
-Articles retenus après tri : 296
+Articles retenus après tri : 451
 Vidéos francophones récentes : 12
   · Gemini gemini-flash-latest : HTTP 503 {
   "error": {
@@ -52,7 +52,23 @@ Vidéos francophones récentes : 12
   }
 }
 
-  · Lot de 20 articles : 8 fiche(s) rédigée(s) par gemini-3.5-flash-lite.
+  · Gemini gemini-3.5-flash-lite : HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  · Gemini gemini-3.5-flash-lite : HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  · Lot de 20 articles : 0 fiche(s) rédigée(s) par aucun modèle.
   · Gemini gemini-flash-latest : HTTP 503 {
   "error": {
     "code": 503,
@@ -85,7 +101,6 @@ Vidéos francophones récentes : 12
   }
 }
 
-  · Lot de 20 articles : 7 fiche(s) rédigée(s) par gemini-flash-lite-latest.
   · Gemini gemini-flash-lite-latest : HTTP 503 {
   "error": {
     "code": 503,
@@ -102,138 +117,16 @@ Vidéos francophones récentes : 12
   }
 }
 
-  · Lot de 20 articles : 6 fiche(s) rédigée(s) par gemini-3.5-flash-lite.
-Fiches détaillées : 12 pages lisibles sur 17 fiches.
-  · Gemini gemini-flash-lite-latest : HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  · Gemini gemini-flash-lite-latest : HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  · Gemini gemini-3.5-flash-lite : HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  · Gemini gemini-3.5-flash-lite : HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  · Gemini gemini-flash-lite-latest : HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  · Gemini gemini-flash-lite-latest : HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  · Gemini gemini-flash-lite-latest : réponse abîmée (Expecting ',' delimiter: line 1 column 6717 (char 6716)), 2 fiche(s) récupérée(s).
-Fiches détaillées écrites : 8.
-  · Gemini gemini-flash-lite-latest : HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  · Gemini gemini-flash-lite-latest : HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  · Gemini gemini-3.5-flash-lite : HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  · Gemini gemini-flash-lite-latest : HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  · Gemini gemini-flash-lite-latest : HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  · Gemini gemini-flash-lite-latest : HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  · Gemini gemini-flash-lite-latest : HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  · Gemini gemini-flash-lite-latest : HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  · Gemini gemini-flash-lite-latest : HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  · Gemini gemini-flash-lite-latest : HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-Illustrations libres de droits : 12 sur 17 fiches (10 image(s) écartée(s) par le contrôle de Gemini).
-Édition n° 50 du 2026-12-07 : 17 fiches, mode Gemini (gemini-3.5-flash-lite), 12 vidéos francophones.
-Demandes à l'IA : gemini-flash-latest 4, gemini-3.8-flash 4, gemini-flash-lite-latest 43, gemini-3.5-flash-lite 8
+  · Gemini gemini-3.5-flash-lite : TimeoutError The read operation timed out
+  · Lot de 20 articles : 0 fiche(s) rédigée(s) par aucun modèle.
+  · Lot de 20 articles : 0 fiche(s) rédigée(s) par aucun modèle.
+Tour 2 : 0 fiche(s) sur 20 voulues, on redemande les manquantes dans 45 secondes.
+  · Lot de 20 articles : 0 fiche(s) rédigée(s) par aucun modèle.
+  · Lot de 20 articles : 0 fiche(s) rédigée(s) par aucun modèle.
+  · Lot de 20 articles : 0 fiche(s) rédigée(s) par aucun modèle.
+Tour 3 : 0 fiche(s) sur 20 voulues, on redemande les manquantes dans 45 secondes.
+  · Lot de 20 articles : 0 fiche(s) rédigée(s) par aucun modèle.
+  · Lot de 20 articles : 0 fiche(s) rédigée(s) par aucun modèle.
+  · Lot de 20 articles : 0 fiche(s) rédigée(s) par aucun modèle.
+Édition n° 51 du 2026-12-08 : 20 fiches, mode sans IA (titres et résumés des sources), 12 vidéos francophones.
+Demandes à l'IA : gemini-flash-latest 4, gemini-3.8-flash 4, gemini-flash-lite-latest 4, gemini-3.5-flash-lite 3
