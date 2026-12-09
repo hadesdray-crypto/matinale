@@ -1,28 +1,7 @@
 Politique & monde : lecture de 20 sources (avec Gemini)…
-Sources lues : 20 ; muettes : 0 [] ; articles : 279
-  · Gemini gemini-flash-latest : HTTP 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
-  · gemini-flash-latest : quota du jour épuisé, ce modèle n'est plus utilisé jusqu'à demain.
-  · Gemini gemini-3.8-flash : HTTP 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
-  · gemini-3.8-flash : quota du jour épuisé, ce modèle n'est plus utilisé jusqu'à demain.
-  · Gemini gemini-flash-lite-latest : JSONDecodeError Expecting property name enclosed in double quotes: line 33 column 7 (char 2626)
-  · Gemini gemini-flash-lite-latest : JSONDecodeError Expecting ',' delimiter: line 292 column 7 (char 18558)
-  · Gemini gemini-3.5-flash-lite : HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  · Gemini gemini-3.5-flash-lite : JSONDecodeError Expecting property name enclosed in double quotes: line 149 column 7 (char 9117)
-Gemini n'a pas répondu : nouvel essai dans 40 secondes.
-Fiches détaillées : 5 pages lisibles sur 10 fiches.
+Sources lues : 20 ; muettes : 0 [] ; articles : 257
+  · Gemini gemini-flash-latest : TimeoutError The read operation timed out
+  · Gemini gemini-3.8-flash : TimeoutError The read operation timed out
   · Gemini gemini-flash-lite-latest : HTTP 503 {
   "error": {
     "code": 503,
@@ -31,7 +10,47 @@ Fiches détaillées : 5 pages lisibles sur 10 fiches.
   }
 }
 
-  · Gemini gemini-flash-lite-latest : réponse abîmée (Expecting ',' delimiter: line 1 column 6003 (char 6002)), 3 fiche(s) récupérée(s).
-Fiches détaillées écrites : 5.
-Politique & monde n° 43 du 2026-12-08 : 10 sujets (3 France, 7 monde), mode Gemini (gemini-flash-lite-latest), fiches détaillées : 5.
-Demandes à l'IA (politique) : gemini-flash-latest 1, gemini-3.8-flash 1, gemini-flash-lite-latest 6, gemini-3.5-flash-lite 2
+Fiches détaillées : 7 pages lisibles sur 10 fiches.
+  · Gemini gemini-flash-lite-latest : HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  · Gemini gemini-flash-lite-latest : HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  · Gemini gemini-flash-lite-latest : HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  · Gemini gemini-3.5-flash-lite : HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  · Gemini gemini-3.5-flash-lite : HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+Fiches détaillées écrites : 4.
+Politique & monde n° 44 du 2026-12-09 : 10 sujets (2 France, 8 monde), mode Gemini (gemini-flash-lite-latest), fiches détaillées : 4.
+Demandes à l'IA (politique) : gemini-flash-latest 1, gemini-3.8-flash 1, gemini-flash-lite-latest 7, gemini-3.5-flash-lite 2
