@@ -1,9 +1,10 @@
 Liens de « Comprendre » : 56 valides sur 56.
 Lecture de 42 sources (avec Gemini)…
   · ESA (technologie) : https://www.esa.int/rssfeed/Our_Activities/Space_Engineering_Technology ne répond pas (HTTPError)
-Sources lues : 41 ; muettes : 1 ['ESA (technologie)']
-Articles retenus après tri : 436
+Sources lues : 40 ; muettes : 2 ['arXiv astrophysique (prépublication)', 'ESA (technologie)']
+Articles retenus après tri : 223
 Vidéos francophones récentes : 12
+  · Lot de 20 articles : 9 fiche(s) rédigée(s) par gemini-flash-latest.
   · Gemini gemini-flash-latest : HTTP 503 {
   "error": {
     "code": 503,
@@ -12,8 +13,8 @@ Vidéos francophones récentes : 12
   }
 }
 
-  · Gemini gemini-flash-latest : TimeoutError The read operation timed out
-  · Gemini gemini-3.8-flash : HTTP 503 {
+  · Lot de 20 articles : 8 fiche(s) rédigée(s) par gemini-flash-latest.
+  · Gemini gemini-flash-latest : HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -21,15 +22,10 @@ Vidéos francophones récentes : 12
   }
 }
 
-  · Gemini gemini-3.8-flash : TimeoutError The read operation timed out
-  · Lot de 20 articles : 6 fiche(s) rédigée(s) par gemini-flash-lite-latest.
-  · Gemini gemini-flash-latest : TimeoutError The read operation timed out
-  · Lot de 20 articles : 9 fiche(s) rédigée(s) par gemini-3.8-flash.
-  · Lot de 20 articles : 9 fiche(s) rédigée(s) par gemini-3.8-flash.
-Fiches détaillées : 12 pages lisibles sur 20 fiches.
-  · Gemini gemini-flash-lite-latest : réponse abîmée (Expecting ',' delimiter: line 1 column 6382 (char 6381)), 2 fiche(s) récupérée(s).
-  · Gemini gemini-flash-lite-latest : réponse abîmée (Expecting ',' delimiter: line 1 column 6956 (char 6955)), 2 fiche(s) récupérée(s).
-Fiches détaillées écrites : 10.
-Illustrations libres de droits : 17 sur 20 fiches (8 image(s) écartée(s) par le contrôle de Gemini).
-Édition n° 54 du 2026-12-11 : 20 fiches, mode Gemini (gemini-3.8-flash), 11 vidéos francophones.
-Demandes à l'IA : gemini-flash-latest 3, gemini-3.8-flash 4, gemini-flash-lite-latest 33
+  · Lot de 20 articles : 9 fiche(s) rédigée(s) par gemini-flash-latest.
+Fiches détaillées : 15 pages lisibles sur 20 fiches.
+  · Gemini gemini-flash-lite-latest : réponse abîmée (Expecting ',' delimiter: line 1 column 6750 (char 6749)), 2 fiche(s) récupérée(s).
+Fiches détaillées écrites : 14.
+Illustrations libres de droits : 15 sur 20 fiches (11 image(s) écartée(s) par le contrôle de Gemini).
+Édition n° 55 du 2026-12-12 : 20 fiches, mode Gemini (gemini-flash-latest), 12 vidéos francophones.
+Demandes à l'IA : gemini-flash-latest 5, gemini-flash-lite-latest 34
