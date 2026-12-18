@@ -1,15 +1,6 @@
 Politique & monde : lecture de 20 sources (avec Gemini)…
 Sources lues : 20 ; muettes : 0 [] ; articles : 299
-  · Gemini gemini-flash-latest : TimeoutError The read operation timed out
-Fiches détaillées : 6 pages lisibles sur 10 fiches.
-  · Gemini gemini-flash-lite-latest : HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-Fiches détaillées écrites : 6.
-Politique & monde n° 51 du 2026-12-17 : 10 sujets (6 France, 4 monde), mode Gemini (gemini-3.8-flash), fiches détaillées : 6.
-Demandes à l'IA (politique) : gemini-flash-latest 1, gemini-3.8-flash 1, gemini-flash-lite-latest 3
+Fiches détaillées : 7 pages lisibles sur 10 fiches.
+Fiches détaillées écrites : 7.
+Politique & monde n° 52 du 2026-12-18 : 10 sujets (5 France, 5 monde), mode Gemini (gemini-flash-latest), fiches détaillées : 7.
+Demandes à l'IA (politique) : gemini-flash-latest 1, gemini-flash-lite-latest 3
