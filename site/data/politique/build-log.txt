@@ -1,8 +1,67 @@
 Politique & monde : lecture de 20 sources (avec Gemini)…
-Sources lues : 20 ; muettes : 0 [] ; articles : 210
-  · Gemini gemini-flash-latest : TimeoutError The read operation timed out
-  · Gemini gemini-3.8-flash : TimeoutError The read operation timed out
-Fiches détaillées : 5 pages lisibles sur 10 fiches.
+  · franceinfo — Politique : https://www.francetvinfo.fr/politique.rss ne répond pas (HTTPError)
+  · France 24 : https://www.france24.com/fr/rss ne répond pas (HTTPError)
+  · franceinfo — Monde : https://www.francetvinfo.fr/monde.rss ne répond pas (HTTPError)
+  · RFI : https://www.rfi.fr/fr/rss ne répond pas (HTTPError)
+Sources lues : 16 ; muettes : 4 ['franceinfo — Politique', 'France 24', 'franceinfo — Monde', 'RFI'] ; articles : 140
+  · Gemini gemini-flash-latest : HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  · Gemini gemini-flash-latest : HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  · Gemini gemini-3.8-flash : HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  · Gemini gemini-3.8-flash : HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  · Gemini gemini-flash-lite-latest : JSONDecodeError Expecting property name enclosed in double quotes: line 35 column 7 (char 2884)
+  · Gemini gemini-flash-lite-latest : HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  · Gemini gemini-3.5-flash-lite : HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+Fiches détaillées : 6 pages lisibles sur 10 fiches.
+  · Gemini gemini-flash-lite-latest : HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
   · Gemini gemini-flash-lite-latest : HTTP 503 {
   "error": {
     "code": 503,
@@ -20,5 +79,5 @@ Fiches détaillées : 5 pages lisibles sur 10 fiches.
 }
 
 Fiches détaillées écrites : 5.
-Politique & monde n° 62 du 2026-12-28 : 10 sujets (4 France, 6 monde), mode Gemini (gemini-flash-lite-latest), fiches détaillées : 5.
-Demandes à l'IA (politique) : gemini-flash-latest 1, gemini-3.8-flash 1, gemini-flash-lite-latest 4, gemini-3.5-flash-lite 1
+Politique & monde n° 63 du 2026-12-29 : 10 sujets (6 France, 4 monde), mode Gemini (gemini-3.5-flash-lite), fiches détaillées : 5.
+Demandes à l'IA (politique) : gemini-flash-latest 2, gemini-3.8-flash 2, gemini-flash-lite-latest 6, gemini-3.5-flash-lite 3
