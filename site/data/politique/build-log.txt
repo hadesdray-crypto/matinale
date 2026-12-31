@@ -1,5 +1,5 @@
 Politique & monde : lecture de 20 sources (avec Gemini)…
-Sources lues : 20 ; muettes : 0 [] ; articles : 221
+Sources lues : 20 ; muettes : 0 [] ; articles : 224
   · Gemini gemini-flash-latest : HTTP 503 {
   "error": {
     "code": 503,
@@ -8,9 +8,7 @@ Sources lues : 20 ; muettes : 0 [] ; articles : 221
   }
 }
 
-  · Gemini gemini-flash-latest : TimeoutError The read operation timed out
-  · Gemini gemini-3.8-flash : TimeoutError The read operation timed out
-  · Gemini gemini-flash-lite-latest : HTTP 503 {
+  · Gemini gemini-flash-latest : HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -18,7 +16,10 @@ Sources lues : 20 ; muettes : 0 [] ; articles : 221
   }
 }
 
-Fiches détaillées : 6 pages lisibles sur 10 fiches.
-Fiches détaillées écrites : 6.
-Politique & monde n° 64 du 2026-12-30 : 10 sujets (3 France, 7 monde), mode Gemini (gemini-flash-lite-latest), fiches détaillées : 6.
-Demandes à l'IA (politique) : gemini-flash-latest 2, gemini-3.8-flash 1, gemini-flash-lite-latest 4
+  · Gemini gemini-3.8-flash : TimeoutError The read operation timed out
+  · Gemini gemini-flash-lite-latest : JSONDecodeError Expecting property name enclosed in double quotes: line 32 column 7 (char 1985)
+Fiches détaillées : 4 pages lisibles sur 10 fiches.
+  · Gemini gemini-flash-lite-latest : JSONDecodeError Invalid \uXXXX escape: line 1 column 294 (char 293)
+Fiches détaillées écrites : 4.
+Politique & monde n° 65 du 2026-12-31 : 10 sujets (6 France, 4 monde), mode Gemini (gemini-flash-lite-latest), fiches détaillées : 4.
+Demandes à l'IA (politique) : gemini-flash-latest 2, gemini-3.8-flash 1, gemini-flash-lite-latest 5
